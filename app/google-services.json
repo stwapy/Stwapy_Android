@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "608344511538",
+    "project_id": "stwapy",
+    "storage_bucket": "stwapy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:608344511538:android:e834a792bf4aabff8f982b",
+        "android_client_info": {
+          "package_name": "stwapy.in"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "608344511538-fbu2hkal9nv4qa6slsi9n0mfabfbnngl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAki2X6BOaY1zYTmC2OdCxT1F_KzwxidAI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "608344511538-fbu2hkal9nv4qa6slsi9n0mfabfbnngl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

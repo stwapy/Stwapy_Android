@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Stwapy Brand Colors -->
+    <color name="stwapy_purple">#5423A5</color>
+    <color name="stwapy_purple_dark">#35105F</color>
+    <color name="stwapy_purple_deep">#24113F</color>
+    <color name="stwapy_purple_light">#F1EAFE</color>
+    
+    <color name="stwapy_orange">#FF7900</color>
+    <color name="stwapy_orange_dark">#D96500</color>
+    <color name="stwapy_orange_light">#FFF0E2</color>
+
+    <!-- Neutrals -->
+    <color name="dark_charcoal">#222222</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_muted">#858585</color>
+    <color name="light_gray_bg">#F5F5F7</color>
+    <color name="border_gray">#E5E7EB</color>
+    <color name="pure_white">#FFFFFF</color>
+
+    <!-- Feedback -->
+    <color name="success_green">#15803D</color>
+    <color name="error_red">#DC2626</color>
+    <color name="warning_amber">#D97706</color>
+</resources>
